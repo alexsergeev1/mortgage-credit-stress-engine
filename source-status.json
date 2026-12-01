@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-29T20:28:22.084Z",
+  "checkedAt": "2026-12-01T01:56:17.972Z",
   "snapshotMonth": "2026-08",
   "snapshotQuarter": "2026Q2",
   "alignedMacroLatest": "2026-09",
@@ -10,7 +10,7 @@
       "snapshot": "2026-08",
       "latest": "2026-11-25",
       "status": "newer",
-      "latestCompleteMonth": "2026-10"
+      "latestCompleteMonth": "2026-11"
     },
     {
       "name": "BLS unemployment rate",
