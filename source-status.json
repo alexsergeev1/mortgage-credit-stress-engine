@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-19T16:59:31.018Z",
+  "checkedAt": "2026-12-20T17:17:38.164Z",
   "snapshotMonth": "2026-08",
   "snapshotQuarter": "2026Q2",
   "alignedMacroLatest": null,
@@ -8,8 +8,9 @@
       "name": "Freddie Mac 30-year mortgage rate",
       "url": "https://fred.stlouisfed.org/series/MORTGAGE30US",
       "snapshot": "2026-08",
-      "latest": null,
-      "status": "unavailable"
+      "latest": "2026-12-17",
+      "status": "newer",
+      "latestCompleteMonth": "2026-11"
     },
     {
       "name": "BLS unemployment rate",
@@ -22,8 +23,9 @@
       "name": "FHFA national purchase-only HPI",
       "url": "https://fred.stlouisfed.org/series/HPIPONM226S",
       "snapshot": "2026-08",
-      "latest": null,
-      "status": "unavailable"
+      "latest": "2026-09-01",
+      "status": "newer",
+      "latestCompleteMonth": "2026-09"
     },
     {
       "name": "FHFA metropolitan HPI",
