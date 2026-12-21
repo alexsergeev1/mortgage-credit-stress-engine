@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-20T17:17:38.164Z",
+  "checkedAt": "2026-12-21T21:02:05.087Z",
   "snapshotMonth": "2026-08",
   "snapshotQuarter": "2026Q2",
-  "alignedMacroLatest": null,
+  "alignedMacroLatest": "2026-09",
   "sources": [
     {
       "name": "Freddie Mac 30-year mortgage rate",
@@ -16,8 +16,9 @@
       "name": "BLS unemployment rate",
       "url": "https://fred.stlouisfed.org/series/UNRATE",
       "snapshot": "2026-08",
-      "latest": null,
-      "status": "unavailable"
+      "latest": "2026-11-01",
+      "status": "newer",
+      "latestCompleteMonth": "2026-11"
     },
     {
       "name": "FHFA national purchase-only HPI",
